@@ -68,6 +68,7 @@ If this list helps your research, please ⭐ and cite:
 | **[Introducing Deep Research (OpenAI)](https://openai.com/index/introducing-deep-research/)** | OpenAI 2025     | [Product Page](https://openai.com/index/introducing-deep-research/) |
 | **[Sonar Deep Research (Perplexity)](https://docs.perplexity.ai/getting-started/models/models/sonar-deep-research)** | Perplexity 2025 | [Model Card](https://docs.perplexity.ai/getting-started/models/models/sonar-deep-research) |
 | **[Qwen Deep Research](https://www.alibabacloud.com/help/en/model-studio/qwen-deep-research)** | Qwen AI 2025    | [Documentation](https://www.alibabacloud.com/help/en/model-studio/qwen-deep-research) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ### Ideation
 ![Ideation](asset/function_ideation.jpg "The different stages in the ideation process and the classification of methods under each stage.")
